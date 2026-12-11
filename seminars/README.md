@@ -8,7 +8,7 @@
 
 - [**S01. От кода обучения к сервису**](https://github.com/hse-ml-prod-2026/ml-prod-demo/tree/s01) — опубликованное проверенное состояние эталона `s01`. Для подготовки окружения и запуска сервиса — [инструкция по uv](../guides/uv.md) и [руководство по Docker](../guides/docker.md), связанное задание — [Z02](../assignments/Z02.md).
 - [**S02. Приёмочные проверки как тесты**](https://github.com/hse-ml-prod-2026/ml-prod-demo/tree/s02) — проверенное состояние эталона `s02`. [Учебный пример с восемью тестами pytest](https://github.com/hse-ml-prod-2026/ml-prod-demo/blob/s02/examples/s02/test_acceptance.py), [инструкция запуска](https://github.com/hse-ml-prod-2026/ml-prod-demo/blob/s02/README.md), связанное задание — [Z03](../assignments/Z03.md).
-- **S03. Проверка входа и запасной ответ** — состояние эталона `s03` (ссылка появится после публикации).
+- [**S03. Проверка входа и запасной ответ**](https://github.com/hse-ml-prod-2026/ml-prod-demo/tree/s03) — проверенное состояние эталона `s03`. [Учебный пример с семью тестами pytest](https://github.com/hse-ml-prod-2026/ml-prod-demo/blob/s03/examples/s03/test_input_validation.py), [инструкция запуска](https://github.com/hse-ml-prod-2026/ml-prod-demo/blob/s03/examples/s03/README.md), связанное задание — [Z04](../assignments/Z04.md).
 - **S04. Нагрузочный прогон** — состояние эталона `s04` (ссылка появится после публикации).
 - **S05. Пакет выпуска и решение** — состояние эталона `s05` (ссылка появится после публикации).
 
